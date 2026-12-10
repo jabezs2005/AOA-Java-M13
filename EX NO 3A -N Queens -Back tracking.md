@@ -28,8 +28,8 @@ If there is no solution to the problem  print  "Solution does not exist"
 ```
 /*
 Program to implement Reverse a String
-Developed by: 
-Register Number:  
+Developed by: JABEZ S
+Register Number: 212223040070
 */
 ```
 
